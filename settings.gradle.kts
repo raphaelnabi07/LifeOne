@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LifeOne."
+rootProject.name = "LifeOne"
 include(":app")
  
